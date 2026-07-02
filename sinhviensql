@@ -1,0 +1,10 @@
+CREATE TABLE SinhVien (
+    MaSinhVien VARCHAR(20) PRIMARY KEY,
+    HoTen NVARCHAR(100),
+    NgaySinh DATE,
+    GioiTinh NVARCHAR(10),
+    Lop VARCHAR(20),
+    Email VARCHAR(100),
+    SoDienThoai VARCHAR(15),
+    DiaChi NVARCHAR(255)
+);
